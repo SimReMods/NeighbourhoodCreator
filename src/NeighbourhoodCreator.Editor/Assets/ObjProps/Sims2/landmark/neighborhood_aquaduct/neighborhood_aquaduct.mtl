@@ -1,0 +1,4 @@
+newmtl neighborhood_aquaduct_surface
+Kd 0.8 0.8 0.8
+map_Kd aquaduct-surface.png
+

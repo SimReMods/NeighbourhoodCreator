@@ -1,0 +1,8 @@
+newmtl neighborhoodoversign_surface
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodhsign-surface.png
+
+newmtl neighborhoodbillboard2_surface1
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbillboard-variation1.png
+

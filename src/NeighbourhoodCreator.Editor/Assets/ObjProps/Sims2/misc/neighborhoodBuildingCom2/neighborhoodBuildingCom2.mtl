@@ -1,0 +1,17 @@
+newmtl neighborhood_genericroof
+Kd 0.8 0.8 0.8
+map_Kd neighborhood-patchroofs.png
+
+newmtl neighborhoodbuildingres1_rail
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbuildingres1_rail-railing.png
+
+newmtl neighborhoodbuildingcom1_roofshading
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbuildingcom3-roof-alpha.png
+map_d neighborhoodbuildingcom3-roof-alpha.png
+
+newmtl neighborhoodbuildingcom2_building
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbuildingcom3-sections-windows.png
+

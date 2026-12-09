@@ -1,0 +1,8 @@
+newmtl treebirch02_diffuse
+Kd 1.5 1.5 1.5
+map_Kd neighborhood-treeland.png
+
+newmtl neighborhoodtreebirchfenced_fence_wroughtiron
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodtreefence-surface-wroughtiron.png
+

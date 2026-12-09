@@ -1,0 +1,25 @@
+newmtl neighborhood_water_tank_tall_reddot
+Kd 0.8 0 0
+
+newmtl neighborhood_water_tank_tall_matte
+Kd 0.8 0.8 0.8
+map_Kd watertower-diffuse.png
+
+newmtl neighborhood_water_tank_tall_strut_material
+Kd 0.8 0.8 0.8
+map_Kd neighborhood-watertower-struts.png
+map_d neighborhood-watertower-struts.png
+
+newmtl neighborhood_water_tank_tall_shiny
+Kd 0.8 0.8 0.8
+map_Kd watertower-diffuse.png
+
+newmtl neighborhood_water_tank_tall_material
+Kd 0.8 0.8 0.8
+map_Kd neighborhood-watertower-walkways.png
+map_d neighborhood-watertower-walkways.png
+
+newmtl neighborhood_water_tank_tall_material1
+Kd 0.8 0.8 0.8
+map_Kd water-tower-simsign.png
+

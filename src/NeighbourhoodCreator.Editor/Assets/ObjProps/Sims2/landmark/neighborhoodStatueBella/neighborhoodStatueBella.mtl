@@ -1,0 +1,8 @@
+newmtl neighborhoodstatuebella_neighborhood_surface
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodstatuebella-surface.png
+
+newmtl neighborhoodstatuebella_neighborhood_bob
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodstatuebella-surface.png
+

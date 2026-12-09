@@ -1,0 +1,4 @@
+newmtl neighborhood_taxicab_material
+Kd 0.8 0.8 0.8
+map_Kd 10ed0000_taxi_vehicle.png
+

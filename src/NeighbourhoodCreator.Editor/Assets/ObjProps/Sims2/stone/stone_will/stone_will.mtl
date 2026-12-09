@@ -1,0 +1,8 @@
+newmtl will_head_stone_material
+Kd 1 1 1
+map_Kd will_head_stone.png
+
+newmtl oq_boulder_top_material
+Kd 0.8 0.8 0.8
+map_Kd boulder-top.png
+

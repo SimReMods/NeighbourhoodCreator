@@ -1,0 +1,4 @@
+newmtl neighborhood_schoolbus_transparent_material1
+Kd 0.8 0.8 0.8
+map_Kd 10b20000_schoolbus_vehicles.png
+

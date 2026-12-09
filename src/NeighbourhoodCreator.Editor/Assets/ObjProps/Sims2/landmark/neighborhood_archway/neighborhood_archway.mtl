@@ -1,0 +1,8 @@
+newmtl neighborhood_archway_stone_material
+Kd 1 1 1
+map_Kd bridge-collumn.png
+
+newmtl neighborhood_archway_stone_material1
+Kd 1 1 1
+map_Kd bridge-cross.png
+

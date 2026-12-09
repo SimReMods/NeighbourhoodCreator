@@ -1,0 +1,4 @@
+newmtl neighborhoodbeachedge2_surface
+Kd 1 1 1
+map_Kd neighborhoodpier_surface.png
+

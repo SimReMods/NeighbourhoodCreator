@@ -1,0 +1,4 @@
+newmtl neighborhoodtropicaltreeclump_surface
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodtropicaltreeclump-surface.png
+

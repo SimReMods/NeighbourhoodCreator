@@ -1,0 +1,8 @@
+newmtl sims_sign_material
+Kd 1 1 1
+map_Kd sims_sign.png
+
+newmtl sign_post_material
+Kd 1 1 1
+map_Kd neighborhood-wood.png
+

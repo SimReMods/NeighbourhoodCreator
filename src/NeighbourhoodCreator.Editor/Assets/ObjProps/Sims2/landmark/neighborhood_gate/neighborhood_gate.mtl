@@ -1,0 +1,4 @@
+newmtl neighborhood_gate_stone_material
+Kd 1 1 1
+map_Kd bridge-collumn.png
+

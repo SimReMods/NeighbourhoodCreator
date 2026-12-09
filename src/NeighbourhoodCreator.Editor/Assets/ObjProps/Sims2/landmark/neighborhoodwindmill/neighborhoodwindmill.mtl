@@ -1,0 +1,9 @@
+newmtl windmill_metal
+Kd 0.8 0.8 0.8
+map_Kd windmill-metal.png
+
+newmtl neighborhood_water_tank_tall_material
+Kd 0.8 0.8 0.8
+map_Kd neighborhood-watertower-walkways.png
+map_d neighborhood-watertower-walkways.png
+

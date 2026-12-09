@@ -1,0 +1,8 @@
+newmtl neighborhoodbarn_light
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbarn-surface.png
+
+newmtl neighborhoodbarn_dark
+Kd 0.32 0.32 0.32
+map_Kd neighborhoodbarn-surface.png
+

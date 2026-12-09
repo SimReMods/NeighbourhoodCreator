@@ -1,0 +1,8 @@
+newmtl neighborhoodpond_surface
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodpond-surface.png
+
+newmtl neighborhoodpond_cattail
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodpond-cattail-surface.png
+

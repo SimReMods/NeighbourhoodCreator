@@ -1,0 +1,8 @@
+newmtl neighborhoodredwood1_bark
+Kd 0.8 0.8 0.8
+map_Kd treebark.png
+
+newmtl neighborhoodredwood1_branches
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodredwood-diffuse.png
+

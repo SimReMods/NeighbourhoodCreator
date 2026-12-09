@@ -1,0 +1,4 @@
+newmtl neighborhoodbillboardfactory_factory
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbillboard-factory.png
+

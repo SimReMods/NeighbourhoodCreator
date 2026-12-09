@@ -1,0 +1,7 @@
+newmtl neighborhood_telelphone_pole_polematerial
+Kd 0.8 0.8 0.8
+map_Kd neighborhood-wood.png
+
+newmtl neighborhood_telelphone_pole_canmaterial
+Kd 0.84 0.84 0.84
+

@@ -1,0 +1,8 @@
+newmtl sign_front_material
+Kd 1 1 1
+map_Kd neighborhood-welcome-sign.png
+
+newmtl sign_post_material
+Kd 1 1 1
+map_Kd neighborhood-wood.png
+

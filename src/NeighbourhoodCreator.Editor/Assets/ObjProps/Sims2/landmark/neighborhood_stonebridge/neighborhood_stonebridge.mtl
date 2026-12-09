@@ -1,0 +1,12 @@
+newmtl neighborhood_stonebridge_bridgeside_material
+Kd 1 1 1
+map_Kd neighborhood-stonebridgeside.png
+
+newmtl neighborhood_stonebridge_bridgeunder
+Kd 1 1 1
+map_Kd neighborhood-stonebridgeunder.png
+
+newmtl neighborhood_stonebridge_deck
+Kd 0.75 0.75 0.64
+map_Kd neighborhood-stonebridgetop.png
+

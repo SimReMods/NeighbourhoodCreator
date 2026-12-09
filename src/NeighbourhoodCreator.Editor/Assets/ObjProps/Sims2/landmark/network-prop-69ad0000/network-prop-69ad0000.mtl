@@ -1,0 +1,4 @@
+newmtl neighborhood_stopsign_material
+Kd 1 1 1
+map_Kd neighborhood-stopsign.png
+

@@ -1,0 +1,4 @@
+newmtl neighborhood_minivan_material
+Kd 0.8 0.8 0.8
+map_Kd 10d90000_minivan_normal.png
+

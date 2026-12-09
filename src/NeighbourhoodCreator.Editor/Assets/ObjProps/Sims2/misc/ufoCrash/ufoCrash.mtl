@@ -1,0 +1,9 @@
+newmtl ufocrash_body
+Kd 0.62 0.62 0.62
+map_Kd ufocrash-body.png
+
+newmtl ufocrash_cabin
+Kd 0.8 0.8 0.8
+map_Kd ufocrash-cabin.png
+map_d ufocrash-cabin.png
+

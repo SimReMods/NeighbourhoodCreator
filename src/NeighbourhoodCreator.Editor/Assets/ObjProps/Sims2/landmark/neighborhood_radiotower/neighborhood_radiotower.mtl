@@ -1,0 +1,21 @@
+newmtl neighborhood_radiotower_red_radiotower
+Kd 0.8 0.8 0.8
+map_Kd neighborhood_radiotower_red.png
+
+newmtl neighborhood_radiotower_white
+Kd 0.8 0.8 0.8
+map_Kd neighborhood_radiotower_white.png
+
+newmtl neighborhood_radiotower_building
+Kd 0.8 0.8 0.8
+map_Kd radio_tower_building.png
+
+newmtl neighborhood_radiotower_base
+Kd 0.8 0.8 0.8
+map_Kd radio_tower_base.png
+
+newmtl neighborhood_radiotower_white_material
+Kd 0.8 0.8 0.8
+map_Kd neighborhood-watertower-walkways.png
+map_d neighborhood-watertower-walkways.png
+

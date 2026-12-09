@@ -1,0 +1,9 @@
+newmtl neighborhoodarrowsign_lights
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodarrowsign-lights.png
+map_d neighborhoodarrowsign-lights.png
+
+newmtl neighborhoodarrowsign_surface
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodarrowsign-surface.png
+

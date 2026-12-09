@@ -1,0 +1,8 @@
+newmtl sculpturetorigatelod90_surfacelod90_rosewood
+Kd 0.8 0.8 0.8
+map_Kd sculpturetorigate-surfacelod90-rosewood.png
+
+newmtl neighborhoodtoriwallwood_repeat
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodfareastwall-repeat-tga.png
+

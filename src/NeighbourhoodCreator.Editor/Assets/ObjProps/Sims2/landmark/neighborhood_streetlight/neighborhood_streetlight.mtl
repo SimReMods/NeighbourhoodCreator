@@ -1,0 +1,7 @@
+newmtl lightingstreetlightlod90_pole_material
+Kd 0.4 0.4 0.4
+
+newmtl lightingstreetlightlod90_streetlight_material
+Kd 1 1 1
+map_Kd neighborhood-streetlight.png
+

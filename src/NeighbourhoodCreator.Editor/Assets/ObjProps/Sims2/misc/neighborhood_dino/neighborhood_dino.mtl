@@ -1,0 +1,5 @@
+newmtl neighborhood_dino_skeleton
+Kd 1 1 1
+map_Kd neighborhood-dino-skeleton.png
+map_d neighborhood-dino-skeleton.png
+

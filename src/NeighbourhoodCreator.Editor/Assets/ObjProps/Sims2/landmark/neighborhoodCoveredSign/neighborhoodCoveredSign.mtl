@@ -1,0 +1,8 @@
+newmtl neighborhoodcoveredsign_diffuse
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodcoveredsign-surface.png
+
+newmtl neighborhoodcoveredsign_sign
+Kd 0.8 0.8 0.8
+map_Kd sims_sign.png
+

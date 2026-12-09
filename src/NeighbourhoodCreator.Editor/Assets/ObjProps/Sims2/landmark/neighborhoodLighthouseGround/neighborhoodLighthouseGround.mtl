@@ -1,0 +1,11 @@
+newmtl neighborhoodlighthouse_glass
+Kd 0.39 0.4 0.16
+
+newmtl neighborhoodlighthouse_surface
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodlighthouse-surface-surface.png
+
+newmtl neighborhoodlighthouse_cliff
+Kd 0.8 0.8 0.8
+map_Kd nh-test-cliff.png
+

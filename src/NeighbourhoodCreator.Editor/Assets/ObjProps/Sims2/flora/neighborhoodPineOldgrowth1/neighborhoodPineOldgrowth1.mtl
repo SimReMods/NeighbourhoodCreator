@@ -1,0 +1,8 @@
+newmtl neighborhoodpineoldgrowth1_bark
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodpinetree_trunk.png
+
+newmtl neighborhoodpineoldgrowth1_bough
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodpinetree_bough.png
+

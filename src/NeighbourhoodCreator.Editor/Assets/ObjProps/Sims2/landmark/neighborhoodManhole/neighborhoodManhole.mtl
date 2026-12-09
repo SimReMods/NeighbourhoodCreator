@@ -1,0 +1,5 @@
+newmtl neighborhoodgutter_surfaceatest
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodep2props-surfaces.png
+map_d neighborhoodep2props-surfaces.png
+

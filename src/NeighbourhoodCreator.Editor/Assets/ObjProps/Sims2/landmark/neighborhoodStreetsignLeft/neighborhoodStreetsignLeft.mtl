@@ -1,0 +1,4 @@
+newmtl neighborhoodstreetsignchildren_walk
+Kd 0.8 0.8 0.8
+map_Kd neighborhood-newsigns-surface.png
+

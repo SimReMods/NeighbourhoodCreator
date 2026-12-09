@@ -1,0 +1,24 @@
+newmtl neighborhoodbuildingres1_repeat
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbuildingres1_repeat-surface.png
+
+newmtl neighborhoodbuildingres1_rail
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbuildingres1_rail-railing.png
+
+newmtl neighborhoodbuildingres1_bits
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbuildingres1_bits-surface.png
+
+newmtl neighborhoodbuildingres1_roof
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbuildingres1_roof-surface.png
+
+newmtl neighborhoodbuildingres1_windows_day
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbuildingres1_repeat-surface.png
+
+newmtl neighborhoodbuildingres1_windows_night
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbuildingres1_repeat-surface-night.png
+

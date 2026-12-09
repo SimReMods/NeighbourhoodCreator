@@ -1,0 +1,5 @@
+newmtl cop_car_material
+Kd 0.8 0.8 0.8
+map_Kd 10640000_copcar_normal.png
+map_d 10640000_copcar_normal.png
+

@@ -1,0 +1,4 @@
+newmtl neighborhood_white_van_material
+Kd 0.8 0.8 0.8
+map_Kd 10ec0000_vanbeater_vehicle.png
+

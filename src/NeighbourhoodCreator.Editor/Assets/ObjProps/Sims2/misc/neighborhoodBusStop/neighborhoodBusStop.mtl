@@ -1,0 +1,9 @@
+newmtl neighborhoodbusstop_surface
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbusstop-surface.png
+
+newmtl neighborhoodbusstop_glass
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbusstop-surface.png
+map_d neighborhoodbusstop-surface.png
+

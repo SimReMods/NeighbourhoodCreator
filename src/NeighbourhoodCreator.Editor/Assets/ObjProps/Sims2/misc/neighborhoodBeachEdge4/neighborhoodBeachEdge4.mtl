@@ -1,0 +1,15 @@
+newmtl neighborhoodbeachedge4_surface
+Kd 0.67 0.66 0.52
+
+newmtl neighborhoodbeachrocksbordera_surface
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbeachrockborder-surface.png
+
+newmtl neighborhoodtropicaltreeclump_surface
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodtropicaltreeclump-surface.png
+
+newmtl treepalm_alpha_top
+Kd 0.8 0.8 0.8
+map_Kd treepalm-surface.png
+

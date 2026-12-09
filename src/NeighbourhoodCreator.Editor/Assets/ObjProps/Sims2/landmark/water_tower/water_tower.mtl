@@ -1,0 +1,13 @@
+newmtl watertower_base_material
+Kd 0.8 0.8 0.8
+map_Kd bridge-collumn.png
+
+newmtl neighborhood_tall_water_tower_metal_material
+Kd 0.8 0.8 0.8
+map_Kd neighborhood-watertower-metal.png
+
+newmtl neighborhood_water_tank_tall_material
+Kd 0.8 0.8 0.8
+map_Kd neighborhood-watertower-walkways.png
+map_d neighborhood-watertower-walkways.png
+

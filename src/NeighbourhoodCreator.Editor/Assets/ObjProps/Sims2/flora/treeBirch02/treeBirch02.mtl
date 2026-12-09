@@ -1,0 +1,4 @@
+newmtl treebirch02_diffuse
+Kd 1.5 1.5 1.5
+map_Kd neighborhood-treeland.png
+

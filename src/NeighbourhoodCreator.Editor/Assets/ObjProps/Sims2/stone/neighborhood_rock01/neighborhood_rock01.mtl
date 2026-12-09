@@ -1,0 +1,4 @@
+newmtl cliff_boulder_material
+Kd 0.8 0.8 0.8
+map_Kd nh-test-cliff.png
+

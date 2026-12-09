@@ -1,0 +1,4 @@
+newmtl neighborhood_junker_car_material
+Kd 0.8 0.8 0.8
+map_Kd 10720000_junker_normal.png
+

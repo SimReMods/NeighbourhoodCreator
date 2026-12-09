@@ -1,0 +1,12 @@
+newmtl neighborhoodtreesforestmedium_green
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodtreesforestmedium.png
+
+newmtl neighborhoodtreesforestmedium_brown
+Kd 0.8 0.52 0.42
+map_Kd neighborhoodtreesforestmedium.png
+
+newmtl neighborhoodtreesforestmedium_blue
+Kd 0.39 0.53 0.8
+map_Kd neighborhoodtreesforestmedium.png
+

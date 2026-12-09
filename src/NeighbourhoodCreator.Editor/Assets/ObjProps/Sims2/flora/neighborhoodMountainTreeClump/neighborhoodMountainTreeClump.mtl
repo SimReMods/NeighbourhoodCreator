@@ -1,0 +1,8 @@
+newmtl neighborhoodmountaintreeclump_bark
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodpinetree_trunk.png
+
+newmtl neighborhoodmountaintreeclump_bough
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodpinetree_bough.png
+

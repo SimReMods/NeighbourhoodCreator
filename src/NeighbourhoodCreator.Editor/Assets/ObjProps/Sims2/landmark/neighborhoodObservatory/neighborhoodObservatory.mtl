@@ -1,0 +1,4 @@
+newmtl neighborhoodobservatory_surface
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodobservatory-surface.png
+

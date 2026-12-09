@@ -1,0 +1,9 @@
+newmtl neighborhoodruinstonehenge_stone
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodruinstonehenge-surface.png
+
+newmtl neighborhoodruinstonehenge_ground
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodruinstonehenge-ring.png
+map_d neighborhoodruinstonehenge-ring.png
+

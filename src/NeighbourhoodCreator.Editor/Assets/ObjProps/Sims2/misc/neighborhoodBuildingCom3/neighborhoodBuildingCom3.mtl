@@ -1,0 +1,21 @@
+newmtl neighborhoodbuildingcom1_bits
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbuildingcom3-bits-surface.png
+
+newmtl neighborhoodbuildingcom3_bits
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbuildingcom2-sections-repeat.png
+
+newmtl neighborhood_genericroof
+Kd 0.8 0.8 0.8
+map_Kd neighborhood-patchroofs.png
+
+newmtl neighborhoodbuildingcom2_building_day
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbuildingcom2-repeat-repeat.png
+
+newmtl neighborhoodbuildingcom2_roofshading1
+Kd 0.8 0.8 0.8
+map_Kd neighborhoodbuildingcom3-roof2-alpha.png
+map_d neighborhoodbuildingcom3-roof2-alpha.png
+

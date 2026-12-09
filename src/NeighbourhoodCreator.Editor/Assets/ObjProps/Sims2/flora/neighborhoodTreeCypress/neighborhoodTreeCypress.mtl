@@ -1,0 +1,7 @@
+newmtl treecypresslod90_bark
+Kd 0.37 0.33 0.22
+
+newmtl treecypresslod90_foliage
+Kd 0.8 0.8 0.8
+map_Kd treecypresslod90-diffuse.png
+
