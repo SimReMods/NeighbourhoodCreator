@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NeighbourhoodCreator.Editor/NeighbourhoodCreator.Editor.csproj" />
+    <Project Path="src/NeighbourhoodCreator.Core/NeighbourhoodCreator.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NeighbourhoodCreator.Core.Tests/NeighbourhoodCreator.Core.Tests.csproj" />
+  </Folder>
+</Solution>

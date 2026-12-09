@@ -1,0 +1,502 @@
+[
+ {
+  "id": "water_tower",
+  "name": "Water tower",
+  "region": "Downtown",
+  "footprint": [
+   9,
+   9
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "police_car",
+  "name": "Police car",
+  "region": "Downtown",
+  "footprint": [
+   3,
+   2
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "fire_truck",
+  "name": "Fire truck",
+  "region": "Downtown",
+  "footprint": [
+   3,
+   8
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "excavator",
+  "name": "Excavator",
+  "region": "Downtown",
+  "footprint": [
+   5,
+   4
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "bulldozer",
+  "name": "Bulldozer",
+  "region": "Downtown",
+  "footprint": [
+   4,
+   3
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "substation",
+  "name": "Power substation",
+  "region": "Downtown",
+  "footprint": [
+   12,
+   20
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "storage_tank",
+  "name": "Storage tank",
+  "region": "Downtown",
+  "footprint": [
+   5,
+   5
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "billboard",
+  "name": "Notice board",
+  "region": "Downtown",
+  "footprint": [
+   2,
+   8
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "utility_pole",
+  "name": "Power pole",
+  "region": "Downtown",
+  "footprint": [
+   1,
+   1
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "studio_hangar",
+  "name": "Sound stage",
+  "region": "StudioTown",
+  "footprint": [
+   18,
+   29
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "studio_water_tower",
+  "name": "Studio water tower",
+  "region": "StudioTown",
+  "footprint": [
+   6,
+   6
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "film_set",
+  "name": "Film set facades",
+  "region": "StudioTown",
+  "footprint": [
+   14,
+   8
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "trailer",
+  "name": "Star trailer",
+  "region": "StudioTown",
+  "footprint": [
+   2,
+   4
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "theatre",
+  "name": "Premiere theatre",
+  "region": "StudioTown",
+  "footprint": [
+   24,
+   31
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "star_gate",
+  "name": "Studio gate",
+  "region": "StudioTown",
+  "footprint": [
+   24,
+   6
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "tour_bus",
+  "name": "Tour bus",
+  "region": "StudioTown",
+  "footprint": [
+   3,
+   5
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "ferry",
+  "name": "Ferry",
+  "region": "VacationIsland",
+  "footprint": [
+   10,
+   37
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "harbour_house",
+  "name": "Ferry terminal",
+  "region": "VacationIsland",
+  "footprint": [
+   14,
+   12
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "harbour_warehouse",
+  "name": "Harbour warehouse",
+  "region": "VacationIsland",
+  "footprint": [
+   9,
+   7
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "pier",
+  "name": "Pier",
+  "region": "VacationIsland",
+  "footprint": [
+   3,
+   24
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "circus_tent",
+  "name": "Circus tent",
+  "region": "MagicTown",
+  "footprint": [
+   23,
+   17
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "covered_bridge",
+  "name": "Covered bridge",
+  "region": "MagicTown",
+  "footprint": [
+   4,
+   9
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "cemetery_gate",
+  "name": "Cemetery gate",
+  "region": "MagicTown",
+  "footprint": [
+   9,
+   2
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "mausoleum",
+  "name": "Mausoleum",
+  "region": "MagicTown",
+  "footprint": [
+   4,
+   3
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "gravestones",
+  "name": "Gravestones",
+  "region": "MagicTown",
+  "footprint": [
+   16,
+   17
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "arch_bridge",
+  "name": "Steel arch bridge",
+  "region": "OldTown",
+  "footprint": [
+   12,
+   56
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "tunnel_portal",
+  "name": "Tunnel portal",
+  "region": "OldTown",
+  "footprint": [
+   12,
+   10
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "concrete_bridge",
+  "name": "Concrete bridge",
+  "region": "OldTown",
+  "footprint": [
+   10,
+   34
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "rock_pile",
+  "name": "Rock pile",
+  "region": "OldTown",
+  "footprint": [
+   10,
+   7
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "chainlink_fence",
+  "name": "Chain-link fence",
+  "region": "Downtown",
+  "footprint": [
+   20,
+   1
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "guard_rail",
+  "name": "Bridge railing",
+  "region": "Downtown",
+  "footprint": [
+   24,
+   1
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "bridge_post",
+  "name": "Bridge post",
+  "region": "Downtown",
+  "footprint": [
+   2,
+   2
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "sea_wall",
+  "name": "Sea wall",
+  "region": "Downtown",
+  "footprint": [
+   16,
+   2
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "sea_serpent",
+  "name": "Sea serpent",
+  "region": "Downtown",
+  "footprint": [
+   8,
+   3
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "brick_factory",
+  "name": "Brick factory",
+  "region": "Downtown",
+  "footprint": [
+   24,
+   30
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "parking_lot",
+  "name": "Parking lot",
+  "region": "StudioTown",
+  "footprint": [
+   24,
+   36
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "parked_cars",
+  "name": "Parked cars",
+  "region": "StudioTown",
+  "footprint": [
+   4,
+   10
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "stadium_dome",
+  "name": "Stadium dome",
+  "region": "StudioTown",
+  "footprint": [
+   23,
+   23
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "grandstand",
+  "name": "Grandstand",
+  "region": "StudioTown",
+  "footprint": [
+   10,
+   32
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "studio_wall",
+  "name": "Studio wall",
+  "region": "StudioTown",
+  "footprint": [
+   24,
+   2
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "plaza_fountain",
+  "name": "Plaza statue",
+  "region": "StudioTown",
+  "footprint": [
+   5,
+   5
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "flower_planter",
+  "name": "Flower planter",
+  "region": "StudioTown",
+  "footprint": [
+   2,
+   2
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "flower_bed",
+  "name": "Flower bed",
+  "region": "StudioTown",
+  "footprint": [
+   12,
+   2
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "road_barrier",
+  "name": "Road end wall",
+  "region": "VacationIsland",
+  "footprint": [
+   9,
+   2
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "hot_air_balloon",
+  "name": "Hot-air balloon",
+  "region": "MagicTown",
+  "footprint": [
+   9,
+   5
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "downtown_bridge",
+  "name": "Bay bridge",
+  "region": "Downtown",
+  "footprint": [
+   8,
+   8
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "cemetery_fence",
+  "name": "Cemetery side gate",
+  "region": "MagicTown",
+  "footprint": [
+   2,
+   11
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "western_set",
+  "name": "Western film set",
+  "region": "StudioTown",
+  "footprint": [
+   5,
+   18
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "studio_parking",
+  "name": "Studio parking lot",
+  "region": "StudioTown",
+  "footprint": [
+   48,
+   21
+  ],
+  "scale": 1.0
+ },
+ {
+  "id": "studio_freeway",
+  "name": "Elevated freeway",
+  "region": "StudioTown",
+  "footprint": [
+   25,
+   25
+  ],
+  "scale": 1.0
+ }
+]

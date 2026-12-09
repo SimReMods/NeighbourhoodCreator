@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+
+# IDEs
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor state and temporary files
+imgui.ini
+*.bak
+*.tmp
+*.nhood.tmp
+
+# Test results
+TestResults/

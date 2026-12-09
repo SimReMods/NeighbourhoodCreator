@@ -1,0 +1,436 @@
+[
+ {
+  "guid": "0x5D767E1F",
+  "name": "Albino Poppies",
+  "file": "Downloads/CopedFlowers/FlowersCoped.iff",
+  "shape": "Flowers",
+  "category": "Flower"
+ },
+ {
+  "guid": "0x2ABC6E73",
+  "name": "Common Feverfew",
+  "file": "ExpansionPack7/FlowersSpellbound.iff",
+  "shape": "Flowers",
+  "category": "Flower"
+ },
+ {
+  "guid": "0xA2DAA08C",
+  "name": "Flowers - Outdoor - Daffodils",
+  "file": "GameData/Objects/FlowersOutdoor.iff",
+  "shape": "Flowers",
+  "category": "Flower"
+ },
+ {
+  "guid": "0xC02B406A",
+  "name": "Flowers - Outdoor - Nasturtium",
+  "file": "GameData/Objects/FlowersOutdoor.iff",
+  "shape": "Flowers",
+  "category": "Flower"
+ },
+ {
+  "guid": "0x65274A4F",
+  "name": "Flowers - Outdoor - Tulips",
+  "file": "GameData/Objects/FlowersOutdoor.iff",
+  "shape": "Flowers",
+  "category": "Flower"
+ },
+ {
+  "guid": "0x96E3398D",
+  "name": "Flowers - Outdoor - Wild",
+  "file": "GameData/Objects/FlowersOutdoor.iff",
+  "shape": "Flowers",
+  "category": "Flower"
+ },
+ {
+  "guid": "0x17332210",
+  "name": "Jasminum Permatrellisium",
+  "file": "ExpansionPack5/FlowersUnleashed.iff",
+  "shape": "Flowers",
+  "category": "Flower"
+ },
+ {
+  "guid": "0x15445522",
+  "name": "Plant - Floor - Bird of Paradise",
+  "file": "Downloads/Plants2/Plants2.iff",
+  "shape": "Flowers",
+  "category": "Flower"
+ },
+ {
+  "guid": "0x10444309",
+  "name": "Riley's Thistle",
+  "file": "ExpansionPack7/FlowersSpellbound.iff",
+  "shape": "Flowers",
+  "category": "Flower"
+ },
+ {
+  "guid": "0x5D723615",
+  "name": "Sunburst Poppies",
+  "file": "Downloads/CopedFlowers/FlowersCoped.iff",
+  "shape": "Flowers",
+  "category": "Flower"
+ },
+ {
+  "guid": "0x5D7B6688",
+  "name": "Tears of the Clown Violets",
+  "file": "Downloads/CopedFlowers/FlowersCoped.iff",
+  "shape": "Flowers",
+  "category": "Flower"
+ },
+ {
+  "guid": "0x0EB692FB",
+  "name": "Shrub - Bamboo",
+  "file": "ExpansionPack2/Shrubs2.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0xDC0BEF65",
+  "name": "Shrub - Beach - Century",
+  "file": "ExpansionPack4/Shrubs3.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0x11EC66D9",
+  "name": "Shrub - Beach - Hau",
+  "file": "ExpansionPack4/Shrubs3.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0x52ED4B7C",
+  "name": "Shrub - Beach - Ti",
+  "file": "ExpansionPack4/Shrubs3.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0x7C24A376",
+  "name": "Shrub - Bush - Autumn",
+  "file": "ExpansionPack7/ShrubsSpellbound.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0xB1153E7D",
+  "name": "Shrub - Cat Tails",
+  "file": "ExpansionPack4/Shrubs3.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0xE9693F98",
+  "name": "Shrub - Gypsy",
+  "file": "ExpansionPack7/ShrubsSpellbound.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0xF2999F51",
+  "name": "Shrub - Hedge Fame",
+  "file": "ExpansionPack6/ShrubsSuperstar.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0xD68E73D8",
+  "name": "Shrub - Hedge High",
+  "file": "GameData/Objects/Shrubs.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0xBB83A08A",
+  "name": "Shrub - Hedge Low",
+  "file": "GameData/Objects/Shrubs.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0x154522AF",
+  "name": "Shrub - Juniper Bush",
+  "file": "Downloads/Plants2/Plants2.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0x34431396",
+  "name": "Shrub - Lily Pad",
+  "file": "ExpansionPack4/Shrubs3.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0x2C555EA3",
+  "name": "Shrub - Low Round",
+  "file": "GameData/Objects/Shrubs.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0xD5CA5425",
+  "name": "Shrub - Rose Bush",
+  "file": "GameData/Objects/Shrubs.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0xAED3C88A",
+  "name": "Shrub - Snowy - Cypress",
+  "file": "ExpansionPack4/Shrubs3.iff",
+  "shape": "Conifer",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0x72BDBB7D",
+  "name": "Shrub - Snowy - Tumbleweed",
+  "file": "ExpansionPack4/Shrubs3.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0x15460FCA",
+  "name": "Shrub - Sword Fern",
+  "file": "Downloads/Plants2/Plants2.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0x4B4D30A9",
+  "name": "Shrub - Tall Round",
+  "file": "GameData/Objects/Shrubs.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0xE4FB60EB",
+  "name": "Topiaries - Dolphin",
+  "file": "Downloads/Topiaries/Topiaries.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0xE48328E1",
+  "name": "Topiaries - Egg",
+  "file": "Downloads/Topiaries/Topiaries.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0xE48C2A23",
+  "name": "Topiaries - Llama",
+  "file": "Downloads/Topiaries/Topiaries.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0xE48D0746",
+  "name": "Topiaries - Pyramid",
+  "file": "Downloads/Topiaries/Topiaries.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0xE482787C",
+  "name": "Topiaries - Skyscraper",
+  "file": "Downloads/Topiaries/Topiaries.iff",
+  "shape": "Bush",
+  "category": "Shrub"
+ },
+ {
+  "guid": "0x15316867",
+  "name": "Plant - Floor - Palm Tree",
+  "file": "Downloads/Plants2/Plants2.iff",
+  "shape": "Palm",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x1671A218",
+  "name": "Tree - Curb",
+  "file": "ExpansionPack3/TreeCurb.iff",
+  "shape": "Deciduous",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x00DD7908",
+  "name": "Tree - Curb - Cherry",
+  "file": "ExpansionPack3/TreeCurb.iff",
+  "shape": "Deciduous",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x2B83B971",
+  "name": "Trees - Apple",
+  "file": "GameData/Objects/Trees.iff",
+  "shape": "Deciduous",
+  "category": "Tree"
+ },
+ {
+  "guid": "0xD9BD21CD",
+  "name": "Trees - Barrel Palm",
+  "file": "ExpansionPack3/TreesHD.iff",
+  "shape": "Palm",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x9DA7B210",
+  "name": "Trees - Beverly Cypress",
+  "file": "ExpansionPack3/TreesHD.iff",
+  "shape": "Conifer",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x1468C3A7",
+  "name": "Trees - Birch",
+  "file": "GameData/Objects/Trees.iff",
+  "shape": "Deciduous",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x99400B4A",
+  "name": "Trees - Cactus",
+  "file": "ExpansionShared/trees2.iff",
+  "shape": "Palm",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x3484C1F7",
+  "name": "Trees - Crape Myrtle",
+  "file": "ExpansionPack3/TreesHD.iff",
+  "shape": "Deciduous",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x8BA56284",
+  "name": "Trees - Fir",
+  "file": "ExpansionPack3/TreesHD.iff",
+  "shape": "Conifer",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x3026A0F4",
+  "name": "Trees - Fir - Large",
+  "file": "ExpansionPack4/Trees4.iff",
+  "shape": "Conifer",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x09D8DCEC",
+  "name": "Trees - Mulberry",
+  "file": "GameData/Objects/Trees.iff",
+  "shape": "Deciduous",
+  "category": "Tree"
+ },
+ {
+  "guid": "0xA02C8857",
+  "name": "Trees - Palm",
+  "file": "ExpansionShared/trees2.iff",
+  "shape": "Palm",
+  "category": "Tree"
+ },
+ {
+  "guid": "0xDE802250",
+  "name": "Trees - Palm 12 Foot",
+  "file": "ExpansionPack3/TreesHD.iff",
+  "shape": "Palm",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x39319021",
+  "name": "Trees - Pine",
+  "file": "GameData/Objects/Trees.iff",
+  "shape": "Conifer",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x5F421524",
+  "name": "Trees - Pine",
+  "file": "ExpansionPack3/TreesHD.iff",
+  "shape": "Conifer",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x3007996E",
+  "name": "Trees - Pine - Large",
+  "file": "ExpansionPack4/Trees4.iff",
+  "shape": "Conifer",
+  "category": "Tree"
+ },
+ {
+  "guid": "0xC99AC74E",
+  "name": "Trees - Poplar",
+  "file": "ExpansionPack3/TreesHD.iff",
+  "shape": "Deciduous",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x440087F3",
+  "name": "Trees - Prune",
+  "file": "ExpansionPack3/TreesHD.iff",
+  "shape": "Deciduous",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x110CF4B1",
+  "name": "Trees - Spellbound - Autumn1",
+  "file": "ExpansionPack7/TreesSpellbound.iff",
+  "shape": "Deciduous",
+  "category": "Tree"
+ },
+ {
+  "guid": "0xB9020120",
+  "name": "Trees - Spellbound - Autumn2",
+  "file": "ExpansionPack7/TreesSpellbound.iff",
+  "shape": "Deciduous",
+  "category": "Tree"
+ },
+ {
+  "guid": "0xF9E11D1C",
+  "name": "Trees - Spellbound - Dead",
+  "file": "ExpansionPack7/TreesSpellbound.iff",
+  "shape": "Deciduous",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x51474702",
+  "name": "Trees - Spruce",
+  "file": "ExpansionPack3/TreesHD.iff",
+  "shape": "Conifer",
+  "category": "Tree"
+ },
+ {
+  "guid": "0xAA86AD2A",
+  "name": "Trees - Spruce - Large",
+  "file": "ExpansionPack4/Trees4.iff",
+  "shape": "Conifer",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x678F09FF",
+  "name": "Trees - Superstar - Orange",
+  "file": "ExpansionPack6/TreesSuperstar.iff",
+  "shape": "Deciduous",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x6854DA61",
+  "name": "Trees - Unleashed - Sycamore",
+  "file": "ExpansionPack5/TreesUnleashed.iff",
+  "shape": "Deciduous",
+  "category": "Tree"
+ },
+ {
+  "guid": "0xCEB2F9B8",
+  "name": "Trees - Unleashed - Willow",
+  "file": "ExpansionPack5/TreesUnleashed.iff",
+  "shape": "Deciduous",
+  "category": "Tree"
+ },
+ {
+  "guid": "0x5C198CBE",
+  "name": "Trees - Willow",
+  "file": "GameData/Objects/Trees.iff",
+  "shape": "Deciduous",
+  "category": "Tree"
+ }
+]
