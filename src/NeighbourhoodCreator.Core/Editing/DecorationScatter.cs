@@ -14,7 +14,7 @@ public sealed class DecorationScatter
 
     public DecorationScatter(int seed = 1234) => _rng = new Random(seed);
 
-    public sealed record Settings(DecorationKind Kind, float Density, float MinScale = 0.8f, float MaxScale = 1.3f, float Spacing = 2.2f,
+    public sealed record Settings(DecorationKind Kind, float Density, float MinScale = 0.8f, float MaxScale = 1.3f, float Spacing = 1.1f,
         uint Plant = 0)
     {
         public static Settings ForPlant(PlantType p, float density, float minScale = 0.8f, float maxScale = 1.3f) =>
@@ -24,10 +24,10 @@ public sealed class DecorationScatter
     /// <summary>Minimum distance between neighbours of a shape (tiles, at scale 1).</summary>
     public static float SpacingFor(DecorationKind kind) => kind switch
     {
-        DecorationKind.Conifer => 2.6f,
-        DecorationKind.Deciduous or DecorationKind.Palm => 3.4f,
-        DecorationKind.Boulder => 3f,
-        _ => 1.6f,
+        DecorationKind.Conifer => 1.3f,
+        DecorationKind.Deciduous or DecorationKind.Palm => 1.7f,
+        DecorationKind.Boulder => 1.5f,
+        _ => 0.8f,
     };
 
     /// <summary>

@@ -9,6 +9,7 @@ internal static class Program
     [STAThread]
     private static int Main(string[] args)
     {
+        Log.Start();
         // Registered explicitly: native AOT builds cannot find the window and input backends by reflection.
         Silk.NET.Windowing.Glfw.GlfwWindowing.RegisterPlatform();
         Silk.NET.Input.Glfw.GlfwInput.RegisterPlatform();
